@@ -1,0 +1,331 @@
+:root {
+    --glow-color: #d11c1c;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    color: white;
+    background: black;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* BACKGROUND */
+.main-bg-wrapper {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.bg-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.25);
+}
+
+.bg-overlay {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, transparent 10%, var(#050a0f) 90%);
+}
+
+
+.main-menu {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 25px 0;
+    background: rgba(0, 0, 0, 0.85);
+    z-index: 100;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 212, 255, 0.2);
+}
+
+.menu-item {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    opacity: 0.5;
+    transition: 0.3s;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    border: #050a0f transparent solid 2px;
+}
+.menu-item:hover {
+    opacity: 1;
+    border-bottom: 2px solid var(--glow-color);
+}
+
+/* .menu-item.active {
+    opacity: 1;
+    text-shadow: 0 0 10px var(--glow-color);
+} */
+
+.main-indicator {
+    position: absolute;
+    bottom: 18px;
+    height: 2px;
+    background: var(--glow-color);
+    transition: 0.4s;
+}
+
+/* SECTIONS */
+.full-page-section {
+    min-height: 100vh;
+    padding: 120px 50px 50px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+}
+
+.section-title {
+    color: var(--glow-color);
+    margin-bottom: 30px;
+    border-bottom: 2px solid;
+    letter-spacing: 5px;
+}
+
+/* HERO DISPLAY */
+.avengers-nav {
+    display: flex;
+    gap: 20px;
+    position: relative;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.nav-item {
+    cursor: pointer;
+    opacity: 0.5;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.nav-item.active {
+    opacity: 1;
+    color: var(--glow-color);
+}
+
+.indicator {
+    position: absolute;
+    bottom: -8px;
+    height: 2px;
+    background: var(--glow-color);
+    transition: 0.3s;
+}
+
+.hero-display {
+    display: flex;
+    width: 90%;
+    max-width: 1100px;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-image-box {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+#hero-img {
+    max-height: 450px;
+    width: auto;
+    filter: drop-shadow(0 0 20px var(--glow-color));
+    transition: 0.5s;
+}
+
+.hero-info {
+    flex: 1.5;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(0, 212, 255, 0.1);
+}
+
+#hero-name {
+    font-size: 2.5rem;
+    margin: 0;
+    color: var(--glow-color);
+    text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.hero-quote-container {
+    border-left: 3px solid var(--glow-color);
+    padding: 5px 20px;
+    background: rgba(255, 255, 255, 0.05);
+    margin: 20px 0;
+}
+
+#hero-quote {
+    font-style: italic;
+    font-size: 1.1rem;
+    color: #eee;
+    margin: 0;
+}
+
+#hero-desc {
+    font-size: 1rem;
+    color: #ccc;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.stat-bar-label {
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    color: var(--glow-color);
+}
+
+.stat-bar {
+    width: 100%;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    margin-top: 5px;
+    position: relative;
+}
+
+.fill {
+    height: 100%;
+    background: var(--glow-color);
+    box-shadow: 0 0 10px var(--glow-color);
+    transition: 1s;
+}
+
+/* MOVIE GRID */
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.movie-card {
+    text-align: center;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-15px);
+    border-color: var(--glow-color);
+}
+
+.movie-card img {
+    width: 100%;
+    height: auto;
+}
+
+/* LANDING PAGE CONTENT */
+.landing-content {
+    text-align: center;
+}
+
+.landing-content h1 {
+    font-size: 4rem;
+    letter-spacing: 10px;
+    margin: 0;
+}
+
+.mouse {
+    width: 25px;
+    height: 40px;
+    border: 2px solid white;
+    border-radius: 20px;
+    position: relative;
+    margin: 20px auto;
+}
+
+.time-node {
+    padding: 10px 40px;
+    position: relative;
+    width: 50%;
+    box-sizing: border-box;
+}
+
+/* Alternating sides */
+.time-node:nth-child(odd) {
+    left: 0;
+    text-align: right;
+}
+
+.time-node:nth-child(even) {
+    left: 50%;
+    text-align: left;
+}
+
+
+.node-content {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #222;
+}
+
+.highlight .node-content {
+    border-color: #ff0000;
+    /* Stark Red for Suit Milestones */
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.2);
+}
+
+.date {
+    font-size: 0.8rem;
+    color: var(--accent);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.suit-info {
+    margin-top: 10px;
+    font-size: 0.75rem;
+    color: #ff4d4d;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+
+/* 2. TIMELINE HOVER EFFECTS */
+.time-node {
+    transition: all 0.4s ease-in-out;
+    cursor: pointer;
+}
+
+/* Make the card pop out and glow when hovered */
+.time-node:hover .node-content {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: var(--accent);
+    transform: scale(1.05);
+    /* Slight zoom */
+    box-shadow: 0 10px 30px rgba(0, 212, 255, 0.3);
+    z-index: 10;
+}
+
+/* Change the side dot color on hover */
+.time-node:hover::after {
+    background: var(--accent);
+    transform: scale(1.5);
+    box-shadow: 0 0 20px var(--accent);
+}
+
+/* Specific effect for Red/Stark highlighted nodes */
+.time-node.highlight:hover .node-content {
+    border-color: #ff0000;
+    box-shadow: 0 10px 30px rgba(255, 0, 0, 0.4);
+}

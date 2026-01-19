@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The OG 6 Avengers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-bg-wrapper">
+        <img src="Avengers.png" class="bg-image" id="bg-layer">
+        <div class="bg-overlay"></div>
+        <div class="scanlines"></div>
+    </div>
+
+    <nav class="main-menu">
+        <a href="#home" class="menu-item">HOME</a>
+        <a href="#heroes" class="menu-item">THE AVENGERS</a>
+        <a href="#movies" class="menu-item">MCU MOVIES</a>
+        <a href="#timeline" class="menu-item">TIMELINE</a>
+        <div class="main-indicator"></div>
+    </nav>
+
+    <section id="home" class="full-page-section">
+        <div class="landing-content">
+            <h1 class="heading">The OLD Avengers</h1>
+            <p>JARVIS IN CONTROL</p>
+            <div class="scroll-indicator" onclick="document.getElementById('heroes').scrollIntoView()">
+                <span>SCROLL TO ENTER</span>
+                <div class="mouse"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="heroes" class="full-page-section">
+        <h2 class="section-title">About Heroes</h2>
+        <nav class="avengers-nav">
+            <div class="nav-item active" data-hero="ironman">IRON MAN(Best Avenger)</div>
+            <div class="nav-item" data-hero="cap">CAPTAIN AMERICA</div>
+            <div class="nav-item" data-hero="thor">THOR</div>
+            <div class="nav-item" data-hero="hulk">HULK</div>
+            <div class="nav-item" data-hero="widow">BLACK WIDOW</div>
+            <div class="nav-item" data-hero="hawkeye">HAWKEYE</div>
+            <div class="indicator"></div>
+        </nav>
+
+        <div class="hero-display">
+            <div class="hero-image-box">
+                <img src="avengers/iron man.png" id="hero-img" alt="Hero Image">
+            </div>
+            <div class="hero-info">
+                <h1 id="hero-name">TONY STARK</h1>
+                <div class="hero-quote-container">
+                    <p id="hero-quote">I am Iron Man.</p>
+                </div>
+                <p id="hero-desc">Genius, billionaire, playboy, philanthropist.</p>
+                
+                <div class="stats-container">
+                    <div class="stat-bar-label">POWER</div>
+                    <div class="stat-bar"><div class="fill" id="power-bar" style="width: 95%;"></div></div>
+                    <div class="stat-bar-label">INTELLIGENCE</div>
+                    <div class="stat-bar"><div class="fill" id="intel-bar" style="width: 99%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="movies" class="full-page-section">
+        <h2 class="section-title">MISSION LOGS</h2>
+        <div class="movie-grid">
+            <div class="movie-card"><img src="Movies/iron man 1.jpeg"><span>Iron Man 1</span></div>
+            <div class="movie-card"><img src="Movies/iron man 2.jpeg"><span>Iron Man 2</span></div>
+            <div class="movie-card"><img src="Movies/thor1.jpeg"><span>Thor</span></div>
+            <div class="movie-card"><img src="Movies/captain1.jpeg"><span>Caption America-The Winter Soldier</span></div>
+            <div class="movie-card"><img src="Movies/avenger1.jpeg"><span>The Avengers</span></div>
+            <div class="movie-card"><img src="Movies/iron man 3.jpeg"><span>Iron Man 3</span></div>
+            <div class="movie-card"><img src="Movies/thor 2.jpeg"><span>Thor-The Dark World</span></div>
+            <div class="movie-card"><img src="Movies/captain 2.jpeg"><span>Captain America-The Winter Soldier</span></div>
+            <div class="movie-card"><img src="Movies/avenger2.jpeg"><span>The Avengers-Age of Ultron</span></div>
+            <div class="movie-card"><img src="Movies/captain 2.jpeg"><span>Caption America - The Civil War</span></div>
+            <div class="movie-card"><img src="Movies/thor 3.jpeg"><span>Thor Rangrock</span></div>
+            <div class="movie-card"><img src="Movies/avengers 3.jpeg"><span>Avengers Infinity War</span></div>
+            <div class="movie-card"><img src="Movies/avengers 4.jpeg"><span>Avengers Endgame</span></div>
+        </div>
+    </section>
+
+    <section id="timeline" class="full-page-section">
+    <h2 class="title">THE STARK LEGACY & AVENGERS CHRONOLOGY</h2>
+    <div class="timeline-container">
+        
+        <div class="time-node">
+            <div class="node-content">
+                <span class="date">1942 - 1945</span>
+                <h3>CAPTAIN AMERICA: THE FIRST AVENGER</h3>
+                <p>Howard Stark assists Project Rebirth. Steve Rogers is frozen in the Arctic. The Tesseract is recovered by S.H.I.E.L.D.</p>
+            </div>
+        </div>
+
+        <div class="time-node highlight">
+            <div class="node-content">
+                <span class="date">2008 - 2010</span>
+                <h3>THE GENESIS OF IRON MAN</h3>
+                <p>Tony Stark builds <strong>Mark 1</strong> in a cave. Upon return, he refines the flight systems with <strong>Mark 2</strong> and the iconic Gold/Titanium <strong>Mark 3</strong>.</p>
+                <div class="suit-info">
+                    <span>SUIT LOG: MK 1-7 (The Originals)</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="time-node">
+            <div class="node-content">
+                <span class="date">2012</span>
+                <h3>THE AVENGERS ASSEMBLE</h3>
+                <p>The Big Six unite. Tony uses <strong>Mark 7</strong> (Laser-guided deployment) to save New York from the Nuke.</p>
+            </div>
+        </div>
+
+        <div class="time-node highlight">
+            <div class="node-content">
+                <span class="date">2013</span>
+                <h3>IRON LEGION PROTOCOL</h3>
+                <p>Tony's PTSD leads to the creation of <strong>Mark 8 through Mark 41</strong>. Including <strong>Igor (MK 38)</strong> and <strong>Silver Centurion (MK 33)</strong>.</p>
+                <div class="suit-info">
+                    <span>SUIT LOG: MK 42 (Autonomous Prehensile Propulsion)</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="time-node">
+            <div class="node-content">
+                <span class="date">2015</span>
+                <h3>AGE OF ULTRON</h3>
+                <p>Tony and Bruce create Vision. Tony deploys <strong>Mark 44 (Hulkbuster)</strong> and <strong>Mark 45</strong> (Neural Interface).</p>
+            </div>
+        </div>
+
+        <div class="time-node highlight">
+            <div class="node-content">
+                <span class="date">2018</span>
+                <h3>INFINITY WAR</h3>
+                <p>Tony debuts <strong>Mark 50</strong>: Nanotechnology. Cap returns from shadows. Thanos snaps his fingers.</p>
+            </div>
+        </div>
+
+        <div class="time-node highlight stark-final">
+            <div class="node-content">
+                <span class="date">2023</span>
+                <h3>THE ENDGAME</h3>
+                <p>Tony completes <strong>Mark 85</strong>. Using the Nano-Gauntlet, he sacrifices himself to save the universe. "I am Iron Man."</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <script src="script.js"></script>
+</body>
+</html>
